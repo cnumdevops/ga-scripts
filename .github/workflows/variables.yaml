@@ -1,0 +1,17 @@
+name: test variables
+
+on: workflow_dispatch
+
+jobs:
+  demo:
+   runs-on: ubuntu-latest
+   steps:
+     - name: step level variables
+     env:
+       city:"Hyderabad"
+       name:"sreenivasa reddy"
+     run: | 
+       echo "My city is $city and my name is $name"
+         
+       
+       
