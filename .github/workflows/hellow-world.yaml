@@ -6,4 +6,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - run: echo "======================================!"
       - run: echo "Hello world, welcome to github actions!"
+      - run: echo "======================================!"
