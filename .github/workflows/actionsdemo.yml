@@ -1,12 +1,18 @@
-name: actions demo
+name: Show File Content
 
-on: workflow_dispatch
+on:
+  workflow_dispatch:
 
 jobs:
-  action-demo:
+  show:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v4
-        
-  
+
+      - name: List files
+        run: ls -ltr
+
+      - name: Display file content
+        run: cat sample.txt
